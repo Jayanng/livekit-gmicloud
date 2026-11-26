@@ -164,6 +164,12 @@ Observed while measuring:
 Community-maintained by Jayanng (GMI Cloud Ambassador); not an official GMI
 Cloud or LiveKit project.
 
+## Audio sample
+
+Hear what the plugin produces: [inworld-tts-2, voice Dennis](assets/samples/inworld-tts-2-dennis.mp3) (10.6 s, MP3).
+
+Generated live 2026-11-26 with livekit-gmicloud 0.1.2, model inworld-tts-2, voice Dennis. Text spoken: "Hello! This is a sample of GMI Cloud voices in LiveKit Agents. Your voice agents can now speak in two hundred and eighty two voices, in over two hundred languages, in real time."
+
 ## License
 
 Apache-2.0
